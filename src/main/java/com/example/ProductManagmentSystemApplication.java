@@ -16,7 +16,7 @@ public class ProductManagmentSystemApplication {
     public ModelMapper modelMapper() {
         ModelMapper mapper = new ModelMapper();
         // Optional: integrate with Spring’s BeanFactory
-        // mapper.getConfiguration().setProvider(SpringIntegration.fromSpring(beanFactory));
+        // mapper.getConfiguration().setProvider(SpringIntegration.fromSpring(beanFactory)); updated
         return mapper;
     }
 
